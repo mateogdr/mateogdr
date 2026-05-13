@@ -1,16 +1,33 @@
-## Hi there 👋
+## Hi, I'm Mateo 👋
 
-<!--
-**mateogdr/mateogdr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Systems Engineering student at ETSIT UPM, passionate about building
+AI-powered systems — from training predictive models to shipping
+LLM applications in production.
 
-Here are some ideas to get you started:
+Currently looking for my first role as a Data / ML Engineer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech stack
+
+**Languages** Python · SQL · TypeScript  
+**Frameworks** FastAPI · Flask  
+**Data & ML** Pandas · scikit-learn · Matplotlib · Seaborn  
+**Infra** Docker · PostgreSQL · MongoDB · AWS S3  
+
+---
+
+## 🚀 Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [mundo-tenis](https://github.com/mateogdr/mundo-tenis) | REST API with authentication and role management | Flask · SQLAlchemy · MySQL |
+
+---
+
+## 📬 Get in touch
+
+I'm currently looking for internships or junior roles in Data / ML Engineering.
+Open to remote or relocation.
+
+[Portfolio](https://portfolio-mateo-garrido-s-projects.vercel.app)
