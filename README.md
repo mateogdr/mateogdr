@@ -1,10 +1,10 @@
 ## Hi, I'm Mateo 👋
 
-Data Systems Engineering student at ETSIT UPM, passionate about building
-data and AI-powered systems — from training predictive models to shipping
-full-stack web applications.
+Third-year **Data Systems Engineering** student at ETSIT, Universidad Politécnica de Madrid,
+building end-to-end data projects in Python and SQL — from collecting and cleaning open data
+to modelling and evaluating it.
 
-Currently looking for my first role as a Data / ML Engineer.
+I'm especially interested in **data platforms, machine learning and quantitative finance**.
 
 ---
 
@@ -23,15 +23,24 @@ Currently looking for my first role as a Data / ML Engineer.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [proyecto_bicimad](https://github.com/mateogdr/proyecto_bicimad) | Predicts daily trips on BiciMAD (Madrid's public bike service) from calendar, weather and recent usage. Best model reaches **8.3 % MAPE** vs 13.2 % for a naive baseline, using a random forest on a relative target to avoid extrapolation issues | Python · pandas · scikit-learn · Jupyter |
-| [mundo-tenis](https://github.com/mateogdr/mundo-tenis) | Full-stack tennis club management app: CRUD for players, courts and users, role-based auth, REST API documented with Swagger, pagination and image uploads | Flask · SQLAlchemy · MySQL · Jinja2 |
-| [portfolio](https://github.com/mateogdr/portfolio) | My personal portfolio with a contact form, deployed on Vercel — [live site](https://portfolio-mateo-garrido-s-projects.vercel.app) | Next.js · TypeScript · Tailwind CSS · Resend |
+| [proyecto_bicimad](https://github.com/mateogdr/proyecto_bicimad) | Daily demand forecast for BiciMAD, Madrid's public bike system, built on 973 days of joined open data (EMT trips, Open-Meteo weather, holidays). Reaches **8.3 % MAPE** vs 13.2 % for a same-weekday-last-week baseline, with a temporal split and no leakage | Python · pandas · scikit-learn · Matplotlib · Jupyter |
+| [mundo-tenis](https://github.com/mateogdr/mundo-tenis) | Full-stack Flask web app where each user builds a personal tennis archive of the players they admire and the courts they've played on. Admin and user roles, REST API documented with OpenAPI 3.0 / Swagger, image uploads with thumbnails, pagination and caching | Python · Flask · SQLAlchemy · MySQL · Jinja2 |
+| [portfolio](https://github.com/mateogdr/portfolio) | My personal portfolio — [live site](https://portfolio-mateo-garrido-s-projects.vercel.app) | Next.js · TypeScript · Tailwind CSS |
+
+---
+
+## 🎓 Education & certifications
+
+- **BSc Data Systems Engineering** — ETSIT, Universidad Politécnica de Madrid (2024 — 2028)
+- **IELTS 7.0** — English C1 (2026)
+- **Introduction to Agent Skills** — Anthropic (2026)
+- **Introduction to Generative AI through Large Language Models** — Universidad Politécnica de Madrid (2025)
 
 ---
 
 ## 📬 Get in touch
 
-I'm currently looking for internships or junior roles in Data / ML Engineering.
-Open to remote or relocation.
+I'm looking for **internships and junior roles** in data engineering, data science and machine learning.
+Based in Madrid and open to on-site, hybrid or remote roles.
 
 [Portfolio](https://portfolio-mateo-garrido-s-projects.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mateogarridodelrio)
