@@ -10,12 +10,12 @@ Currently looking for my first role as a Data / ML Engineer.
 
 ## 🛠 Tech stack
 
-**Languages** Python · SQL · TypeScript  
-**Data & ML** Pandas · NumPy · scikit-learn · Matplotlib · Jupyter  
-**Backend** Flask · SQLAlchemy · REST APIs · OpenAPI / Swagger  
+**Languages** Python · SQL · TypeScript · JavaScript · C/C++ · R · HTML/CSS  
+**Data & ML** pandas · NumPy · scikit-learn · TensorFlow · Matplotlib · Jupyter · Time series · OpenCV · MediaPipe  
+**Databases** MySQL · PostgreSQL · MongoDB · RDF/SPARQL  
+**Backend** Flask · SQLAlchemy · Node.js · Express · REST APIs · OpenAPI / Swagger  
 **Frontend** Next.js · React · Tailwind CSS · Framer Motion  
-**Databases** MySQL  
-**Deploy** Vercel  
+**DevOps & Tools** Docker · Kubernetes · Git/GitHub · Linux · Vercel · Excel  
 
 ---
 
@@ -34,4 +34,4 @@ Currently looking for my first role as a Data / ML Engineer.
 I'm currently looking for internships or junior roles in Data / ML Engineering.
 Open to remote or relocation.
 
-[Portfolio](https://portfolio-mateo-garrido-s-projects.vercel.app)
+[Portfolio](https://portfolio-mateo-garrido-s-projects.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mateogarridodelrio)
