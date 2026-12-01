@@ -24,6 +24,7 @@ I'm especially interested in **data platforms, machine learning and quantitative
 | Project | What it does | Stack |
 |---|---|---|
 | [proyecto_bicimad](https://github.com/mateogdr/proyecto_bicimad) | Daily demand forecast for BiciMAD, Madrid's public bike system, built on 973 days of joined open data (EMT trips, Open-Meteo weather, holidays). Reaches **8.3 % MAPE** vs 13.2 % for a same-weekday-last-week baseline, with a temporal split and no leakage | Python · pandas · scikit-learn · Matplotlib · Jupyter |
+| [eurichallenge-2026](https://mateogarrido.vercel.app/projects/eurichallenge-2026) | Real-time rehabilitation monitor built in 48 h by a team of three at the EURIChallenge 2026 hackathon (ETSIT-UPM). Counts shoulder abductions and squats and detects trunk compensations from a single webcam; front-facing squats went from **0/6 to 6/6** vs the starting code | Python · MediaPipe · OpenCV · NumPy · Docker |
 | [mundo-tenis](https://github.com/mateogdr/mundo-tenis) | Full-stack Flask web app where each user builds a personal tennis archive of the players they admire and the courts they've played on. Admin and user roles, REST API documented with OpenAPI 3.0 / Swagger, image uploads with thumbnails, pagination and caching | Python · Flask · SQLAlchemy · MySQL · Jinja2 |
 | [portfolio](https://github.com/mateogdr/portfolio) | My personal portfolio — [live site](https://mateogarrido.vercel.app/) | Next.js · TypeScript · Tailwind CSS |
 
