@@ -43,4 +43,4 @@ I'm especially interested in **data platforms, machine learning and quantitative
 I'm looking for **internships and junior roles** in data engineering, data science and machine learning.
 Based in Madrid and open to on-site, hybrid or remote roles.
 
-[Portfolio](https://portfolio-mateo-garrido-s-projects.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mateogarridodelrio)
+[Portfolio](https://mateogarrido.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mateogarridodelrio)
